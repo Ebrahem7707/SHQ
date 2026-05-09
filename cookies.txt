@@ -1,0 +1,5 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+3iskk.online	TRUE	/	FALSE	1999999999	CF_AppSession	3990b817e0b75646
+3iskk.online	TRUE	/	FALSE	1999999999	PHPSESSID	428ff7551dc53eb20bacaeb146ad28a1
+
